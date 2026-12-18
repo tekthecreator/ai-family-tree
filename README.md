@@ -1,6 +1,6 @@
 # Build your family tree with ChatGPT
 
-[**Open the family tree prompt**](./blob/main/prompts/ai-family-tree-prompt.md) and copy the full text into a private ChatGPT project.
+[**Open the family tree prompt**](https://github.com/tekthecreator/ai-family-tree/blob/main/prompts/ai-family-tree-prompt.md) and copy the full text into a private ChatGPT project.
 
 This is the genealogy prompt from the video. Give Codex a few family clues, and it will work backward through accessible records, one generation at a time. The prompt asks it to build a family tree you can explore, show the evidence behind each connection, and keep track of unanswered questions.
 
